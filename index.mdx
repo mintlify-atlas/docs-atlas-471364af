@@ -1,133 +1,58 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
-icon: 'star'
+title: "Creepers: Free Subdomains for Developers and Gamers"
+description: "Register free subdomains under creepers.sbs, creepers.cloud, creepers.pro, creepers.lol, and run-it.tech. No fees, no credit cards — just a GitHub Pull Request."
 ---
 
-## Setting up
+Creepers is a free subdomain provider operated by [CreeperHUB](https://creeperhub.net), designed for developers, Minecraft players, and anyone who wants a personalized online presence. Registration happens entirely through GitHub — fork the repo, add a JSON file, open a pull request, and your subdomain goes live within 24 hours.
 
-Get your documentation site up and running in minutes.
-
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
-
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
-
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
+<CardGroup cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Register your first subdomain in minutes with our step-by-step guide.
   </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
+  <Card title="Available Domains" icon="globe" href="/available-domains">
+    Browse all supported TLDs and choose the right one for your project.
   </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+  <Card title="DNS Record Types" icon="server" href="/guides/dns-record-types">
+    Learn how to configure A, AAAA, CNAME, MX, NS, TXT, and SRV records.
   </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
+  <Card title="Terms of Service" icon="file-contract" href="/policies/terms-of-service">
+    Understand the rules and responsibilities for using this service.
   </Card>
-</Columns>
+</CardGroup>
 
-## Create beautiful pages
+## How it works
 
-Everything you need to create world-class documentation.
+Creepers uses GitHub as the registration interface. You submit your DNS configuration as a JSON file via Pull Request, it gets reviewed and merged by the CreeperHUB team, and your subdomain goes live — all for free.
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+<Steps>
+  <Step title="Fork the repository">
+    Fork [creepersbs/register](https://github.com/creepersbs/register) on GitHub and star it to stay up to date.
+  </Step>
+  <Step title="Create your domain file">
+    Add a `.json` file to the `/domains` folder named after your desired subdomain (e.g., `myproject.json`). Use the provided templates to configure your DNS records.
+  </Step>
+  <Step title="Open a Pull Request">
+    Submit a Pull Request with your JSON file. Review the checklist, confirm you agree to the Terms of Service, and wait for approval.
+  </Step>
+  <Step title="Go live">
+    Once your PR is merged, your subdomain is live — usually within 24 hours to one week.
+  </Step>
+</Steps>
 
-## Make your content agent ready
+## Who is this for?
 
-Make your docs work for humans and AI agents alike.
+<CardGroup cols={3}>
+  <Card title="Developers" icon="code">
+    Showcase projects and APIs with a professional subdomain instead of a bare IP address.
+  </Card>
+  <Card title="Minecraft Players" icon="gamepad">
+    Point a friendly domain at your server's IP and SRV records so players connect easily.
+  </Card>
+  <Card title="Anyone" icon="user">
+    Personal sites, portfolios, side projects — if it's on the internet, it deserves a real domain name.
+  </Card>
+</CardGroup>
 
-<Columns cols={2}>
-  <Card
-    title="Prompt component"
-    icon="robot"
-    href="/agent-ready/prompt"
-  >
-    Embed shareable AI prompts readers can copy or open in Cursor.
-  </Card>
-  <Card
-    title="Visibility"
-    icon="eye"
-    href="/agent-ready/visibility"
-  >
-    Show different content to humans and agents reading your docs.
-  </Card>
-  <Card
-    title="Contextual menu"
-    icon="bolt"
-    href="/agent-ready/contextual"
-  >
-    Give readers one-click access to Claude, ChatGPT, Cursor, and more.
-  </Card>
-  <Card
-    title="AI coding tools"
-    icon="wand-magic-sparkles"
-    href="/ai-tools/claude-code"
-  >
-    Set up Claude Code, Cursor, or Windsurf with Mintlify's skill.
-  </Card>
-</Columns>
-
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+<Note>
+  Subdomains are provided free of charge with no hidden fees. Up to **8 subdomains per account** (2 per TLD) are allowed. By submitting a request you agree to the [Terms of Service](/policies/terms-of-service).
+</Note>
